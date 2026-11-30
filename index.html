@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>RPG Server</title>
 <style>
 :root{--bg:#14141a;--panel:#1e1e26;--fg:#e8e8ee;--dim:#9a9aa8;--gold:#ffb300}
@@ -10,16 +10,24 @@ h1{font-size:2.4rem;margin:0;color:var(--gold)}.addr{color:var(--dim);margin:4px
 .btn{display:inline-block;background:var(--gold);color:#111;font-weight:700;padding:14px 28px;text-decoration:none;font-size:1.1rem}
 section{background:var(--panel);padding:20px 24px;margin:22px 0}h2{margin:0 0 8px;font-size:1.2rem}
 ol,ul{margin:8px 0 0;padding-left:22px}small{color:var(--dim)}
+.btn+.btn{margin-left:10px}.btn.alt{background:transparent;color:var(--gold);border:2px solid var(--gold)}
+@media (max-width:560px){.btn{display:block;text-align:center}.btn+.btn{margin:10px 0 0}}
 </style></head><body><main>
-<h1>RPG Server</h1><div class="addr">impairment-placement.tun.ply.gg</div>
-<a class="btn" href="https://github.com/jakkritlue/rpg-server/releases/latest/download/RPG-Launcher-Setup.exe">Download the installer (Windows .exe)</a>
-<p><small>About 41 MB. Windows may ask you to confirm because the file is unsigned. Needs TLauncher with Minecraft 1.20.1 installed.</small></p>
-<section><h2>How to play</h2><ol>
-<li>Download <b>RPG-Launcher-Setup.exe</b> and run it. It installs the launcher and puts an icon on your desktop.</li>
-<li>Open the <b>RPG Launcher</b> icon on your desktop. If TLauncher or Minecraft 1.20.1 is missing, the launcher shows a checklist with a button to the TLauncher download page: install TLauncher, open it once, choose <b>1.20.1</b>, press Play until the main menu appears, close it and press <b>Check again</b>.</li>
-<li>Register (first time) or log in with your username and password, then press <b>Start Game</b>.</li>
-<li>TLauncher opens on the Forge 1.20.1 version. Your TLauncher nickname must be the same as your username. Press Play.</li>
-<li>In the main menu press <b>Start Game</b>: you join the server.</li></ol></section>
-<section><h2>News</h2><p>Welcome! Level up, choose a job, clear gates and dungeons. World bosses appear in server events: watch the announcements.</p></section>
-<section><h2>Rules</h2><ul><li>Be respectful to every player.</li><li>No cheating: x-ray, hacked clients, auto-clickers (the server checks your mods).</li><li>No griefing or stealing.</li><li>Never share your password.</li></ul></section>
+<h1>RPG Server</h1><div class="addr">impairment-placement.tun.ply.gg &middot; Minecraft 1.20.1 Forge</div>
+<a class="btn" href="https://github.com/jakkritlue/rpg-server/releases/latest/download/RPG-Prism.zip">ดาวน์โหลดสำหรับ Prism Launcher</a><a class="btn alt" href="https://github.com/jakkritlue/rpg-server/releases/latest/download/RPG-Installer.zip">ตัวติดตั้งสำหรับ launcher อื่น</a>
+<p><small>ไฟล์ละประมาณ 15 MB มี Forge 1.20.1 (47.4.28), มอดครบทุกตัว, resource pack และที่อยู่เซิร์ฟ</small></p>
+<section><h2>แบบ Prism Launcher (แนะนำ)</h2><ol>
+<li>ลง <a href="https://prismlauncher.org" style="color:var(--gold)">Prism Launcher</a> แล้วล็อกอินบัญชี Microsoft</li>
+<li>โหลด <b>RPG-Prism.zip</b> แล้วลากใส่หน้าต่าง Prism → กด OK</li>
+<li>ดับเบิลคลิก <b>RPG Server</b> ทุกครั้งที่เปิด มอดจะอัพเดทจากเซิร์ฟเอง แล้วเกมจะเข้าเซิร์ฟให้เลย</li></ol></section>
+<section><h2>แบบ launcher ปกติ / TLauncher</h2><ol>
+<li>โหลด <b>RPG-Installer.zip</b> แล้วแตกไฟล์</li>
+<li>ดับเบิลคลิก <b>Install.bat</b> ตัวติดตั้งจะลง Forge 1.20.1 และมอดให้ครบ (รันซ้ำเพื่ออัพเดทได้)</li>
+<li>เปิด launcher เลือกเวอร์ชัน <b>forge 1.20.1</b> → Play → กดปุ่ม <b>Join RPG Server</b> ในหน้าแรก</li></ol></section>
+<section><h2>เข้าเกมครั้งแรก</h2><ul>
+<li>ระหว่างโลกโหลดจะมีหน้า Login ขึ้นมา พิมพ์รหัสผ่าน (อย่างน้อย 4 ตัว) แล้วกด <b>Register</b></li>
+<li>ครั้งต่อไปพิมพ์รหัสแล้วกด Login (ติ๊ก Remember password ไว้ได้)</li>
+<li>ชื่อในเกมคือชื่อบัญชี: ห้ามซ้ำหรือคล้ายชื่อคนอื่น</li></ul></section>
+<section><h2>ข่าว</h2><p>ยินดีต้อนรับ! เก็บเลเวล เลือกอาชีพ ลงดันเจี้ยน ไต่หอคอย Tower of Trials ชิงรางวัลทุกฤดูกาล และรอบอสโลกตามประกาศในเซิร์ฟ</p></section>
+<section><h2>กฎ</h2><ul><li>เคารพผู้เล่นทุกคน</li><li>ห้ามโกง: x-ray, hacked client, auto-clicker (เซิร์ฟเช็คมอดของคุณ)</li><li>ห้ามแกล้งทำลายหรือขโมยของ</li><li>อย่าบอกรหัสผ่านกับใคร</li></ul></section>
 </main></body></html>
